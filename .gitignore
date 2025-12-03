@@ -1,0 +1,48 @@
+# === СБОРКА И КОМПИЛЯЦИЯ ===
+build/
+cmake-build-debug/
+x64/
+x86/
+Debug/
+Release/
+
+# === ФАЙЛЫ CMAKE ===
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+CMakeLists.txt
+
+# === ИСПОЛНЯЕМЫЕ ФАЙЛЫ ===
+*.exe
+*.dll
+*.lib
+*.pdb
+*.obj
+*.ilk
+*.exp
+*.idb
+
+# === НАСТРОЙКИ IDE ===
+.vscode/
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.user
+*.vcxproj.filters
+
+# === МУСОР ОТ ТЕСТОВ И ОТЧЕТЫ ===
+CoverageReport*/
+LastCoverageResults.log
+test_cube*.txt
+
+# === ДОКУМЕНТАЦИЯ ===
+Doxyfile
+docs/
+doxygen_sqlite3.db
+
+# === СИСТЕМНЫЕ ФАЙЛЫ ===
+Thumbs.db
+Desktop.ini
+.DS_Store
