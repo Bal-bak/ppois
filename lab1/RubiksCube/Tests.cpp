@@ -83,7 +83,7 @@ protected:
     RubiksCube* cube;
 };
 
-TEST_F(RubiksCubeTest, GetSetColor) {
+TEST_F(RubiksCubeTest, GetSetColor) {   
     cube->setColor(FaceType::Front, 0, 0, Color::Red);
     EXPECT_EQ(cube->getColor(FaceType::Front, 0, 0), Color::Red);
 }
