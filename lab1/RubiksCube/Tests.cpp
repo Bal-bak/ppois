@@ -116,10 +116,7 @@ TEST_F(RubiksCubeTest, IsSolvedCheck) {
     EXPECT_TRUE(cube->isSolved());
 }
 
-
-
 //Utils, Printer 
-
 
 TEST(UtilsTest, ColorCharConversionsFull) {
     std::vector<std::pair<Color, char>> pairs = {
@@ -146,9 +143,7 @@ TEST(PrinterTest, OutputDoesNotCrash) {
     EXPECT_NE(output.find('W'), std::string::npos);
 }
 
-
 //FileLoader
-
 
 class FileLoaderTest : public ::testing::Test {
 protected:

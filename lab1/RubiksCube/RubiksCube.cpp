@@ -18,7 +18,6 @@ namespace {
 }
 
 class Human{
-
 };
 
 const std::array<std::array<RubiksCube::AdjacentFace, 4>, COUNT_OF_FACES> RubiksCube::RelationshipTable = { {
