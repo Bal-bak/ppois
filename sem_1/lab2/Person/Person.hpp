@@ -119,7 +119,7 @@ public:
 /**
  * @brief Базовый класс для всех сотрудников почты.
  */
-class Employee : public Person {
+class Employee : public Person  {
 protected:
     int employeeID;           ///< Уникальный табельный номер.
     double salary;            ///< Текущий оклад сотрудника.

@@ -91,7 +91,7 @@ void Postman::setBagCapacity(double cap) {
     bagCapacity = cap; 
 }
 
-void Postman::executeMovement(double distance, Vehicle* /*vehicle*/) {
+void Postman::executeMovement(double distance, Vehicle*) {
     this->walkDistance(distance); 
 }
 
